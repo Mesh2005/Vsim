@@ -1,0 +1,170 @@
+.pomodoro-container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.pomodoro-card {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.pomodoro-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pomodoro-header h2 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.mode-selector {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.mode-selector button {
+  padding: 10px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  color: #666;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.mode-selector button:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.mode-selector button.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.timer-display {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.timer-circle {
+  position: relative;
+  width: 300px;
+  height: 300px;
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.progress-ring-background {
+  opacity: 0.3;
+}
+
+.progress-ring-progress {
+  transition: stroke-dashoffset 1s linear;
+}
+
+.timer-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.time-display {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #333;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.timer-mode {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.control-btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.control-btn.primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.control-btn.primary:hover {
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.control-btn.secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.control-btn.secondary:hover {
+  background: #d0d0d0;
+}
+
+.pomodoro-stats {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 2px solid #e0e0e0;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.stat-icon {
+  font-size: 1.5rem;
+}
+
+.stat-text {
+  font-size: 1.1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.stat-info {
+  color: #666;
+  font-style: italic;
+}
+
+.stat-info p {
+  margin: 0;
+}
+
+
+
+

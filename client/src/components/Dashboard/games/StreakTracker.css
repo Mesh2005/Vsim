@@ -1,0 +1,102 @@
+.streak-tracker {
+  padding: 20px;
+}
+
+.streak-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.streak-header h2 {
+  color: #333;
+  font-size: 2rem;
+}
+
+.streak-display {
+  text-align: center;
+}
+
+.current-streak {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border-radius: 20px;
+  padding: 40px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(245, 87, 108, 0.3);
+}
+
+.streak-number {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.streak-label {
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+.streak-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.info-item .label {
+  color: #666;
+  font-weight: 500;
+}
+
+.info-item .value {
+  color: #333;
+  font-weight: 700;
+}
+
+.streak-tips {
+  background: #fff3e0;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: left;
+}
+
+.streak-tips h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.streak-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.streak-tips li {
+  padding: 8px 0;
+  color: #666;
+  padding-left: 25px;
+  position: relative;
+}
+
+.streak-tips li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #f57c00;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+
+
+
